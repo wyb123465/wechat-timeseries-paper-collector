@@ -1,0 +1,45 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Test and coverage output
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local collector runs and smoke-test roots
+/.demo/
+/.demo-*/
+/.verify-*/
+/logs/
+/library/
+/indexes/
+/articles/
+/accounts.txt
+/config.yaml
+/config/categories.yaml
+/scripts/run_collector.ps1
+/scripts/install_windows_task.ps1
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

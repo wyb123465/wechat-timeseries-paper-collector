@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat-timeseries-paper-collector"
+version = "0.1.0"
+description = "Local CLI for collecting and organizing time-series papers mentioned in WeChat articles."
+requires-python = ">=3.10"
+
+[project.scripts]
+paper_collector = "paper_collector.cli:console"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
